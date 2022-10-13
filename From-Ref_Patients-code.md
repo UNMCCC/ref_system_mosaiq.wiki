@@ -4,5 +4,7 @@
 *  All patients in the Mosaiq DB were checked.  This needs to be monitored.  
 *  Training needs to be done to catch newly created test patients.	
 
-## Usage:  Select pat_id1 from MosaiqAdmin.dbo.Patient_List where is_valid = 'Y'
-## Author: Debbie Healy 11/17/21
+## Usage:  
+Select pat_id1 from MosaiqAdmin.dbo.Patient_List where is_valid = 'Y'
+## Author: 
+Debbie Healy 11/17/21
