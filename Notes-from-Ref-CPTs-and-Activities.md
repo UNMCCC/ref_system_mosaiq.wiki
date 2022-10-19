@@ -66,7 +66,7 @@ Also included are "Invalid" CPT Codes, such as those starting with 'X'.
    However,"No Bill" is not counted in visits because it was never include due to lack of clarity as to its purpose
 
 ## GIST of this code 
-* It categorizes code to properly help other data extractions.
+**Ref CPTs and Activities** categorizes code to properly help other data extractions.
 * Extracts all relevant data from CPT
 * Groups the 'Administrative' set of codes (hardcode values)
 * Stash all non-admin codes in a temp table.
