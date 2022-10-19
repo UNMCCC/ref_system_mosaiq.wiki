@@ -14,3 +14,27 @@ When a charge is Reviewed the codes are considered to be correct.  However, they
 
 ## Result in:
 Multiple Charge rows for each SchSet (Appt Slip), which speaks about procedures, and the likes.
+### Field List
+* patid
+* appdt
+* appdt-patid
+* schsetid
+* appddtm
+* activity
+* schloc
+* schProviderId
+* chargePatID
+* chgid
+* prsid
+* cptcode
+* cptdescmq
+* procnameIdx
+* procCatIdx
+* modifier (1,2,3 and 4)
+* daysunits
+* chgProviderID
+* facility
+* DX (1, 2 , 3 and 4)
+* topogId (1,2,3 and 4)
+* chgCreateDttm
+* rundate
