@@ -74,7 +74,9 @@ Also included are "Invalid" CPT Codes, such as those starting with 'X'.
 * Group Billing codes, leveraging billing system codes in IDX (About 1,500 codes)
 * Group HCPCS codes, leveraging billing system codes in IDX (first code letter A,C,G,J,P,Q,S or ? and drug waste codes JW. (About 500 codes)
 * Group Scheduling codes. Whatever is used in the schedule slip, plus a few hard coded stragglers such as 'gv, 'ir', etc. (About 1200 codes)
-* Group Activity codes
+* Group Observation Order codes. Whatever codes used with the (Observation) Orders via ObsReq tables, leverages IDX again. (About a bit over 1000)
+* Is there an IDX match? Note that in a flag
+* Create final table, which has the original CPT pull with flags for isBilling, isAdministrative, etc
 
 
 
