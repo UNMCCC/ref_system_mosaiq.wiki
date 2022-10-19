@@ -15,6 +15,7 @@ See [https://www.medicalbillingandcoding.org/hcpcs-codes/](https://www.medicalbi
 
 *  Healthcare Common Procedure Coding System (HCPCS), commonly pronounced “hicks-picks. 
 *  HCPCS identify WHAT A PROVIDER USES (drugs, devices, etc)
+*  HCPCS have three levels.  Level 1 are the CPTs.  Level II represent non-physical services (ambulance rides, durable equipment, etc). Last level is about the hick picks modifiers.
 
  When we talk about HCPCS, we are referring to the alphanumeric codes that begin with a letter. Technically these are Level II HCPCS. The letter(generally) indicates the type. J-codes, for example, are the codes for non-orally administered medication and chemotherapy drugs. 
 
