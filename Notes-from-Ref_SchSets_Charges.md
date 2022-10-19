@@ -46,7 +46,7 @@ Multiple Charge rows for each SchSet (Appt Slip), which speaks about procedures,
 * chgCreateDttm
 * rundate
 
-## Code overview
+## Code overview and insights
 * stash previous data extract contents in temp table
 * specifically, stash previous chg_ids, so we can see which ones are new via join of new extract.
 *  Criteria:
@@ -55,3 +55,6 @@ Multiple Charge rows for each SchSet (Appt Slip), which speaks about procedures,
     *  Prof or Tech charge (or both) has been extracted (as long as 1 has exported, the coding is correct)
     *  Note that data is only as good as it is at the time it leaves Mosaiq.  Errors in coding are changed in the billing systems (IDX/Soarian)
 
+* joins charge (restricted to newChgIds) with schedule, ref_SchSets, ref_CPTs_and_Activities, schedule, Topog.
+* limits to billing CPY categories.
+* outputs to Ref_SchSet_Charges.
