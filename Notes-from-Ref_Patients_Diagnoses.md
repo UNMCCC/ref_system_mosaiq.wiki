@@ -14,7 +14,7 @@ with the following field list:
 * dx + dx_desc
 * rundate
 
-# Code flows
+## Code flows
 * Capture previous content into temp table as well as oldids into a separate temp table
 * Capture unique patID, appdt, DX from Ref_SchSet_Charges. (where the DX aint null)
 * using Oldis, join new extract to have a delta of what is new from last time.
