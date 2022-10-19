@@ -43,8 +43,8 @@ Multiple Charge rows for each SchSet (Appt Slip), which speaks about procedures,
 * stash previous data extract contents in temp table
 * specifically, stash previous chg_ids, so we can see which ones are new via join of new extract.
 *  Criteria:
-*         *  Charge not voided 
-*         *  Charge has been reviewed
-*         *  Prof or Tech charge (or both) has been extracted (as long as 1 has exported, the coding is correct)
-*         *  Note that data is only as good as it is at the time it leaves Mosaiq.  Errors in coding are changed in the billing systems (IDX/Soarian)
+*  Charge not voided 
+*  Charge has been reviewed
+*  Prof or Tech charge (or both) has been extracted (as long as 1 has exported, the coding is correct)
+*  Note that data is only as good as it is at the time it leaves Mosaiq.  Errors in coding are changed in the billing systems (IDX/Soarian)
 
