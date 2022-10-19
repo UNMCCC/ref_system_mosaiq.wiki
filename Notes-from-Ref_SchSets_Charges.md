@@ -1,0 +1,16 @@
+## Summary
+Ref_SchSet_Charges was originally to extract charges that had a schedule associated and create a feed for the UNMCCC CRIIS Datawarehouse, mapping these data to procedures; for an appointment, there can be multiple procedures, these are captured with this code. Debbie expanded the feed by relaxing the appointment requirement. In the spirit of gathering all data about the procedures, we offer certain Mosaiq captured charges not performed at 1201 hospital, but elsewhere.  
+
+## Overview and detailed notes
+Charges are linked to Mosaiq.dbo.Schedule via sch_id, which may not the the current tip-record sch_id. 
+So find the sch_set that the charge belongs to.
+CHARGES table doesn't have appt date.  It has procedure_dtTm -- the date component = appt date but proc time and appt time may differ
+SOMETIMES CHARGES do not have the correct SCH_ID assigned or have NO SCH_ID assigned at all
+THE SCH_ID that is captured in CHARGE TABLE will the the id AT TIME TIME THE CHARGE WAS CODE CAPTURED and may not be the latest and greatest sch_id.  
+SO ALWAYS USE SCH_SET_ID for comparisons
+Some Charges (such as Interventional Radiation) are entered for procedures performed at other HSC facilities (OSIS...). 
+Since these will not have an associated appt, they won't be used for RS21 (requirement of matching appt dt)
+When a charge is Reviewed the codes are considered to be correct.  However, they can be re-reviewed, but there is no history of a re-review
+
+## Result in:
+Multiple Charge rows for each SchSet (Appt Slip), which speaks about procedures, and the likes.
