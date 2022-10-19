@@ -71,7 +71,10 @@ Also included are "Invalid" CPT Codes, such as those starting with 'X'.
 * Extracts all relevant data from CPT
 * Groups the 'Administrative' set of codes (hardcode values)
 * Stash all non-admin codes in a temp table.
-* Group Billing codes, leveraging billing system codes in IDX
+* Group Billing codes, leveraging billing system codes in IDX (About 1,500 codes)
+* Group HCPCS codes, leveraging billing system codes in IDX (first code letter A,C,G,J,P,Q,S or ? and drug waste codes JW. (About 500 codes)
+* Group Scheduling codes. Whatever is used in the schedule slip, plus a few hard coded stragglers such as 'gv, 'ir', etc. (About 1200 codes)
+* Group Activity codes
 
 
 
