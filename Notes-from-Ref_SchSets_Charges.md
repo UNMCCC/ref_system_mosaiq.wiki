@@ -12,6 +12,13 @@ Some Charges (such as Interventional Radiation) are entered for procedures perfo
 Since these will not have an associated appt, they won't be used for RS21 (requirement of matching appt dt)
 When a charge is Reviewed the codes are considered to be correct.  However, they can be re-reviewed, but there is no history of a re-review
 
+There will still be charges that ARE NOT matched to Schedules.  
+
+There are 3 main reasons for this:
+1. Charges are for Radiation planning and simulation, which are billable events but the patient is not present
+1. Charges are for activities for which the Activity Code was DELETED and so is not found in ref_SchSets
+1. Procedure was done at another site (such as surgeries done at OSIS).  Appt is not scheduled at CCC in Mosaiq, but charges are entered in Mosaiq for our providers.
+
 ## Result in:
 Multiple Charge rows for each SchSet (Appt Slip), which speaks about procedures, and the likes.
 ### Field List
